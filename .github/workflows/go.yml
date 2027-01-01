@@ -31,6 +31,6 @@ jobs:
         go-version: stable
         cache: false
     - run: go mod init github.com/acronis/jet && go mod tidy
-    - uses: golangci/golangci-lint-action@v9
+    - uses: golangci/golangci-lint-action@v10
       with:
         version: v2.15
